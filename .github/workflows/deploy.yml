@@ -66,7 +66,7 @@ jobs:
           persist-credentials: false
 
       - name: Deploy to Firebase
-        uses: w9jds/firebase-action@35d0fd9b92b2c66dcd13f1b72dacc588e89e7567 # v15.32.1
+        uses: w9jds/firebase-action@1e119a521bc08f3473e7c7b882df84924449f283 # v16.0.1
         with:
           args: deploy --only hosting
         env:
